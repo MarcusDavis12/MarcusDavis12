@@ -1,5 +1,5 @@
-# Marcus Davis
-## Software Engineer · Full-Stack Development · Python
+# Marcus Davis Jr.
+## Software Engineer · Full-Stack Development · Go
 
 > Hello and thank you for visiting my GitHub.  
 > I’m a Mississippi-made, Nashville-based developer focused on building practical software, understanding complex systems, and turning ambitious ideas into working applications.
@@ -13,27 +13,26 @@ Progress for progress’s sake is often feared in software engineering. I push b
 
 ---
 
-<sub style="text-align: center;" >LEARN / EXPLORE / BUILD</sub>
+<sub style="text-align: center;" >A Living Skill & Project Set </sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
 <h3 align="center">01 / TECHNOLOGIES</h3>
-<p align="center"><sub>TOOLS THAT POWER THE JOURNEY</sub></p>
 
 ### Frameworks & Libraries
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,nodejs,express,react&perline=3&theme=dark"
-       alt="HTML, CSS, Bootstrap, Node.js, Express.js, React"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react&perline=3&theme=dark"
+       alt="HTML, CSS, React"/>
 </p>
 
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,py,&perline=3&theme=dark"
-       alt="JavaScript, Python"/>
+  <img src="https://skillicons.dev/icons?i=go,py,&perline=3&theme=dark"
+       alt="Go, Python"/>
 </p>
 
 ### DATABASES
@@ -46,8 +45,8 @@ Progress for progress’s sake is often feared in software engineering. I push b
 ### DEVELOPER TOOLS
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode&perline=3"
-       alt="Git, GitHub, Linux, Visual Studio Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker&perline=3"
+       alt="Git, GitHub, Linux, Docker" />
 </p>
 
 </td>
@@ -66,30 +65,10 @@ Progress for progress’s sake is often feared in software engineering. I push b
 <td width="33%" valign="top">
 
 <h3 align="center">02 / Focuses</h3>
-<p align="center"><sub>IDEAS INTO REALITY</sub></p>
 
 **CURRENT PROJECTS**
 
 ### Marian Map
 + Interactive web application to explore Marian Apparitions
 
-### Saints Research Pipeline
-+ Well-tested backend system with reproducible examples
-
-
 ---
-
-### CURRENTLY LEARNING
-+ React.js
-+ AWS
-+ Docker
-
-</td>
-</tr>
-</table>
-
-<sub style="text-align: center;" >ALWAYS EXPLORING. ALWAYS BUILDING.</sub>
-
----
-<!--Add more Contex-->
-🏴‍☠️:GIZWKZ3BKNSWQVDPMNZGCTI=
