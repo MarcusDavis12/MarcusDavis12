@@ -1,10 +1,10 @@
 # Marcus Davis Jr.
 ## Software Engineer · Full-Stack Development · Go
 
-> Hello and thank you for visiting my GitHub.  
-> I’m a Mississippi-made, Nashville-based developer focused on building practical software, understanding complex systems, and turning ambitious ideas into working applications.
+Hello and thank you for visiting my GitHub.  
+I’m a Mississippi-made, Nashville-based developer focused on building practical software, understanding complex systems, and turning ambitious ideas into working applications.
 
-My passion and direction are best expressed through my all-time favorite film, [*2001: A Space Odyssey*](https://www.imdb.com/title/tt0062622/ "Check it out"). Just as the monolith advances humanity, I aim to contribute to meaningful progress.  
+>My passion and direction are best expressed through my all-time favorite film, [*2001: A Space Odyssey*](https://www.imdb.com/title/tt0062622/ "Check it out"). Just as the monolith >advances humanity, I aim to contribute to meaningful progress.  
 
 Progress for progress’s sake is often feared in software engineering. I push back against that fear with the words of one of Mississippi’s finest:
 
