@@ -31,8 +31,8 @@ Progress for progress’s sake is often feared in software engineering. I push b
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=go,py,&perline=3&theme=dark"
-       alt="Go, Python"/>
+  <img src="https://skillicons.dev/icons?i=go,py,c&perline=3&theme=dark"
+       alt="Go, Python, C"/>
 </p>
 
 ### DATABASES
