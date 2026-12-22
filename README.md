@@ -32,7 +32,7 @@ Progress for progress’s sake is often feared in software engineering. I push b
 
 <p>
   <img src="https://skillicons.dev/icons?i=go,py,c&perline=3&theme=dark"
-       alt="Go, Python, C"/>
+       alt="Go, Python, js"/>
 </p>
 
 ### DATABASES
@@ -70,5 +70,17 @@ Progress for progress’s sake is often feared in software engineering. I push b
 
 ### Marian Map
 + Interactive web application to explore Marian Apparitions
+
+---
+### BlockPharmaceutical
++ Blockchain for sending prescriptions from prescriber to pharmacy, with encrypted patient data. Written in Go.
+
+---
+### AgentPhysical
++ An open-source autonomous agent harness to tackle the Physical-Engineering's Last Exam (PLE)
+
+---
+### Saints Research Pipeline
++ An agentic research pipeline design to create a validated master collection of database of Catholic saints and causes for canonization
 
 ---
