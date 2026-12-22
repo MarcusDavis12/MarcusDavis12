@@ -83,4 +83,3 @@ Progress for progress’s sake is often feared in software engineering. I push b
 ### Saints Research Pipeline
 + An agentic research pipeline design to create a validated master collection of database of Catholic saints and causes for canonization
 
----
