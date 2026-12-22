@@ -13,7 +13,6 @@ Progress for progress’s sake is often feared in software engineering. I push b
 
 ---
 
-<sub style="text-align: center;" >A Living Skill & Project Set </sub>
 
 <table>
 <tr>
